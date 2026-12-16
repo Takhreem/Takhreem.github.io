@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Shaik Takhreem, B.Tech Computer Science student interested in AI, machine learning and software development." />
+  <title>Shaik Takhreem | Computer Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">ST<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> B.Tech Computer Science Student</p>
+        <h1>Hi, I'm <span>Shaik Takhreem.</span></h1>
+        <h2>Curious about AI, machine learning & building useful software.</h2>
+        <p class="hero-text">I’m a third-year Computer Science student at SRM University–AP. I enjoy learning new technologies and applying them through academic and team projects.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="quick-links">
+          <a href="https://www.linkedin.com/in/takhreem-shaik-09875a33b/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/Takhreem" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="hero-card-inner">
+          <div class="monogram">ST</div>
+          <p class="card-kicker">CURRENT FOCUS</p>
+          <h3>Learning by<br>building.</h3>
+          <div class="focus-tags"><span>Python</span><span>Machine Learning</span><span>GenAI</span><span>Software Development</span></div>
+          <div class="card-bottom"><span>SRM University–AP</span><span>2024 — 2028</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>A little about me</h2></div>
+      <div class="about-grid">
+        <p class="about-lead">I’m a Computer Science undergraduate interested in the intersection of intelligent systems and practical software development.</p>
+        <div class="about-detail">
+          <p>Through coursework, research exposure and collaborative projects, I’ve explored machine learning, generative AI, web development and data analysis. I value curiosity, teamwork and steady improvement, and I’m looking for opportunities to learn from real-world engineering work.</p>
+          <div class="stats">
+            <div><strong>8.65</strong><span>CGPA / 10</span></div>
+            <div><strong>3rd</strong><span>Year, B.Tech CSE</span></div>
+            <div><strong>AI + SWE</strong><span>Areas of interest</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Skills & technologies</h2><p class="section-intro">Technologies I’ve studied or used in coursework and projects. My proficiency varies by tool.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming</h3><div class="chips"><span>Python</span><span>Java</span><span>C</span><span>C++</span><span>JavaScript</span><span>SQL</span></div></article>
+          <article class="skill-card"><div class="skill-icon">◈</div><h3>AI & Data</h3><div class="chips"><span>Machine Learning</span><span>Generative AI</span><span>TensorFlow (Basic)</span><span>NumPy</span><span>Pandas</span><span>scikit-learn</span></div></article>
+          <article class="skill-card"><div class="skill-icon">▧</div><h3>Web & Backend</h3><div class="chips"><span>HTML</span><span>CSS</span><span>React</span><span>Node.js</span><span>Express</span><span>Flask</span><span>FastAPI</span></div></article>
+          <article class="skill-card"><div class="skill-icon">⚙</div><h3>Tools & Databases</h3><div class="chips"><span>MongoDB</span><span>MySQL</span><span>SQLite</span><span>Git</span><span>GitHub</span><span>VS Code</span><span>Postman</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects</h2><p class="section-intro">Selected academic and team projects across AI, data and software development.</p></div>
+      <div class="projects-grid">
+        <article class="project-card featured">
+          <div class="project-top"><span class="project-type">GENERATIVE AI · TEAM PROJECT</span><span class="project-number">01</span></div>
+          <h3>FinServe AI</h3>
+          <p>A customer communication assistant concept that helps staff draft, review and approve customer-facing messages. Uses a FastAPI backend, React interface, Gemini for text generation and retrieval from official public information sources for fact checking.</p>
+          <div class="chips"><span>Python</span><span>FastAPI</span><span>React</span><span>Gemini API</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">MACHINE LEARNING · TEAM PROJECT</span><span class="project-number">02</span></div>
+          <h3>Household Energy Analysis</h3>
+          <p>Analysed a large household electricity-consumption dataset and explored prediction, clustering and anomaly-detection approaches using Python-based data science and machine-learning libraries.</p>
+          <div class="chips"><span>Python</span><span>Pandas</span><span>scikit-learn</span><span>Colab</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">WEB APPLICATION</span><span class="project-number">03</span></div>
+          <h3>SMART FIX</h3>
+          <p>A civic issue reporting application concept for submitting local issues with images and location details, tracking complaint status and supporting complaint management.</p>
+          <div class="chips"><span>Python</span><span>Flask</span><span>SQLite</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">FULL-STACK DEVELOPMENT</span><span class="project-number">04</span></div>
+          <h3>JobATS</h3>
+          <p>A job application management system built with a Node.js and Express backend, MongoDB and an MVC-style project structure. Includes user, job and application workflows.</p>
+          <div class="chips"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Mongoose</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">JAVA APPLICATION · TEAM PROJECT</span><span class="project-number">05</span></div>
+          <h3>Hospital Appointment Management</h3>
+          <p>A desktop application concept for managing patients, doctors and appointment records, developed using Java, Swing, JDBC and MySQL.</p>
+          <div class="chips"><span>Java</span><span>Swing</span><span>JDBC</span><span>MySQL</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="experience">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">04 / EXPERIENCE & LEARNING</p><h2>Research & involvement</h2></div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">JUN — JUL 2026</div>
+            <div><h3>Medical Image Analysis Research Internship</h3><p class="timeline-place">SRM University–AP</p><p>Reviewed and presented research literature on medical image analysis, exploring approaches including U-Net, Vision Transformers, foundation models and related evaluation methods. The work focused on literature review and presentation.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">CAMPUS ACTIVITIES</div>
+            <div><h3>Core Member — Brain and Mind Strategic Games Club</h3><p>Supported the organisation of club activities, events and strategic games.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">HACKATHONS</div>
+            <div><h3>Hackathon participation</h3><p>Participated in SIH, ISRO and Astra hackathons; reached Round 2 in Adobe Hackathon and Flipkart GRiD.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="certifications">
+      <div class="section-heading"><p class="eyebrow">05 / CONTINUOUS LEARNING</p><h2>Certifications</h2></div>
+      <div class="cert-list">
+        <div><span class="cert-mark">✳</span><p><strong>MongoDB Associate Developer</strong><small>MongoDB</small></p></div>
+        <div><span class="cert-mark">✳</span><p><strong>Object-Oriented Programming with Java</strong><small>Coursera</small></p></div>
+        <div><span class="cert-mark">✳</span><p><strong>Generative AI</strong><small>Coursera</small></p></div>
+        <div><span class="cert-mark">✳</span><p><strong>Psychology, Mental Health and Well-being</strong><small>NPTEL · 100/100</small></p></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">06 / CONTACT</p>
+        <h2>Let’s connect.</h2>
+        <p>I’m interested in internship opportunities, learning from experienced teams and contributing to meaningful projects.</p>
+        <div class="contact-actions">
+          <a class="button light" href="https://www.linkedin.com/in/takhreem-shaik-09875a33b/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a>
+          <a class="button outline-light" href="https://github.com/Takhreem" target="_blank" rel="noreferrer">View GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><span>© <span id="year"></span> Shaik Takhreem</span><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
